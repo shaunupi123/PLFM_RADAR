@@ -219,10 +219,4 @@ Areas where help is especially appreciated:
 - **Software Developers**: Enhance Python GUI and SDK
 - **Beta Testers**: University researchers, drone startups, advanced makers
 
-## 📞 Contact & Collaboration
-
-I welcome serious inquiries from researchers, engineers, and potential collaborators. However, due to the high volume of interest in this project, please understand that I cannot guarantee a response to every message.
-
-- **Technical questions or bug reports**: Please [open a GitHub issue](https://github.com/NawfalMotii79/PLFM_RADAR/issues) so the whole community can benefit from the discussion.
-- **Collaboration, licensing, or business inquiries**: 📧 nawfal.motii.33 [at] gmail [dot] com
 
